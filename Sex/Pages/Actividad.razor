@@ -1,0 +1,46 @@
+﻿@page "/actividad"
+
+<PageTitle>ACTIVIDAD</PageTitle>
+
+<h1>Actividad</h1>
+
+<div class="mb-3">
+	<label for="nombre" class="form-label">Nombre</label>
+	<input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+</div>
+
+<div class="mb-3">
+	<img src="images/xd.png" alt="Imagen de ejemplo" class="img-fluid rounded shadow" />
+</div>
+
+<table class="table table-striped table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>#</th>
+            <th>Elemento</th>
+            <th>Descripción</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Label</td>
+            <td>Etiqueta para mostrar texto</td>
+        </tr>
+    </tbody>
+</table>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Increment</button>
+
+
+@code {
+    private string nombre = string.Empty;
+    private string mensaje = string.Empty;
+
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+}
